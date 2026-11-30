@@ -1,0 +1,10 @@
+{
+	"name": "ADLS_loan_mngmnt_data",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://loanmanagementdatalake.dfs.core.windows.net/"
+		}
+	}
+}
