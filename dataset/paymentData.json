@@ -1,0 +1,24 @@
+{
+	"name": "paymentData",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ADLS_loan_mngmnt_data",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "payment.csv",
+				"folderPath": "payment",
+				"fileSystem": "source-data"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
